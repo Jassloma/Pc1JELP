@@ -10,7 +10,9 @@ public class Main {
         System.out.println("en crear");
         System.out.println("repositorio");
         System.out.println("usando git");
-        
+        System.out.println("por medio de");
+        System.out.println("la consola");
+        System.out.println("gitbash");
         
     }
     
